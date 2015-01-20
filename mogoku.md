@@ -1,10 +1,13 @@
-■URL
+■動作確認URL
 http://amazing.ruby.iijgio.com/users/sign_in
 
-■mogokのgit情報
-amazingsilverruby
-Ddd8u9iqUa
+■mogokuコントロールパネル
+https://portal.mogok.jp/
 
-■gmailの情報
+■mogokのgitリポジトリ
+user : amazingsilverruby
+pass : Ddd8u9iqUa
+
+■mogokのユーザーアカウント作成時の登録したgmailの情報
 amazingsilverruby@gmail.com
 Ddd8u9iqUa
