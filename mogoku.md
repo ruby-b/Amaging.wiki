@@ -1,6 +1,6 @@
 ### ■動作確認URL
-http://amazing.ruby.iijgio.com/users/sign_in
+http://amazingmogok.ruby.iijgio.com/
 
 
 ### ■ログインユーザー / パスワード
-amazingsilverruby@gmail.com / silverruby
+amazingsilverruby@gmail.com / 1234567890
